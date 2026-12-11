@@ -1,6 +1,6 @@
 # Términos de Servicio — ChillPocket
 
-**Última actualización:** 24 de noviembre de 2026  
+**Última actualización:** 11 de diciembre de 2026  
 **Desarrollador:** ChillWorks-apps  
 **Contacto:** development@chillworks-apps.com
 
@@ -12,9 +12,9 @@ Al descargar, instalar o usar ChillPocket ("la App"), aceptas estos Términos de
 
 ## 2. Descripción del servicio
 
-ChillPocket es una aplicación de control financiero personal que permite registrar, categorizar y visualizar ingresos y gastos en tu moneda, programar movimientos recurrentes, establecer controles de gasto y objetivos de ahorro, recibir resúmenes semanales y mensuales, y compartir categorías u objetivos con otras personas. De forma opcional, ofrece funciones asistidas por inteligencia artificial (lectura de tickets por foto o desde una imagen compartida, entrada por voz), la anotación automática de compras a partir de los avisos de tus apps bancarias (en Android, leyendo sus notificaciones; en iPhone, mediante una automatización de la app Atajos que configuras tú) y, cuando esté disponible, la conexión con cuentas bancarias reales mediante Open Banking (Enable Banking).
+ChillPocket es una aplicación de control financiero personal que permite registrar, categorizar y visualizar ingresos y gastos en tu moneda, programar movimientos recurrentes, establecer controles de gasto y objetivos de ahorro, recibir resúmenes semanales y mensuales, y compartir categorías u objetivos con otras personas. De forma opcional, ofrece funciones asistidas por inteligencia artificial (lectura de tickets por foto o desde una imagen compartida, entrada por voz) y la anotación automática de compras a partir de los avisos de tus apps bancarias (en Android, leyendo sus notificaciones; en iPhone, mediante una automatización de la app Atajos que configuras tú).
 
-La App está disponible en once idiomas y en los países donde la publicamos en Google Play y en la App Store; algunas funciones dependen del país, del idioma de tu banco o de la versión de Android o iOS de tu dispositivo.
+La App está disponible en once idiomas y en los países donde la publicamos en Google Play y en la App Store. La anotación automática depende del idioma y del formato de los avisos de tu banco y de la versión de Android o iOS de tu dispositivo.
 
 ## 3. Elegibilidad
 
@@ -23,12 +23,12 @@ La App no está dirigida a menores de 13 años. Si eres menor de edad según la 
 ## 4. Planes, prueba y suscripción
 
 - ChillPocket ofrece un **plan gratuito** con publicidad (un banner y, solo si eliges verlos, anuncios a pantalla completa) y un plan de pago, **ChillPocket Pro**, sin publicidad y con funciones adicionales. El precio se muestra en la App y en la tienda (Google Play o App Store) en tu moneda local y puede variar según el país; el importe exacto es el que ves en la tienda antes de pagar.
-- Al empezar a usar la App puedes disfrutar, mientras esté disponible, de una **prueba gratuita con acceso completo** (actualmente de 14 días; la App te indica su duración), sin introducir ningún método de pago. Es de **un solo uso por dispositivo**: borrar la cuenta no la reinicia, y no está permitido reinstalar la App ni borrar sus datos para repetirla (sección 11). Al terminar, la App pasa al plan gratuito salvo que contrates Pro; no se realiza ningún cobro automático.
+- Al empezar a usar la App puedes disfrutar, mientras esté disponible, de una **prueba gratuita con acceso completo** (actualmente de 14 días; la App te indica su duración), sin introducir ningún método de pago. Es de **un solo uso por dispositivo**: borrar la cuenta no la reinicia, y no está permitido reinstalar la App ni borrar sus datos para repetirla (sección 10). Al terminar, la App pasa al plan gratuito salvo que contrates Pro; no se realiza ningún cobro automático.
 - ChillPocket Pro es una **suscripción mensual de renovación automática**. Se gestiona a través de Google Play (Android) o de la App Store de Apple (iPhone) y se procesa con RevenueCat. El cobro se hace en tu cuenta de la tienda al confirmar la compra y se repite cada mes hasta que la canceles; en la App Store, para evitar el siguiente cobro debes cancelarla al menos 24 horas antes de que termine el periodo en curso. Puedes gestionarla y cancelarla cuando quieras en los ajustes de suscripciones de tu cuenta de la tienda, también desde Ajustes → Mi Plan en la App. Precios, facturación, cancelaciones y reembolsos se rigen por las políticas de la tienda; no ofrecemos reembolsos directos.
 - Una suscripción contratada en Google Play solo puede restaurarse en dispositivos Android con la misma cuenta de Google, y una contratada en la App Store solo en dispositivos Apple con la misma cuenta de Apple. No se traslada de una tienda a la otra.
 - Si tu suscripción termina, conservas todos tus datos, pero las funciones Pro quedan desactivadas hasta que la renueves. En particular, las categorías y objetivos compartidos dejan de sincronizarse y quedan congelados en su último estado (sección 7).
 - Si la tienda no está disponible en tu dispositivo, la App sigue funcionando en el plan gratuito, pero no podrás contratar ni restaurar Pro hasta que lo esté.
-- Algunas funciones se anuncian como "Muy pronto": están en desarrollo y no forman parte de lo que contratas al suscribirte.
+- Al suscribirte contratas las funciones Pro disponibles en la App en ese momento, tal y como las describe la pantalla de planes.
 
 ## 5. Funciones asistidas por inteligencia artificial (clave propia)
 
@@ -54,49 +54,40 @@ La App no está dirigida a menores de 13 años. Si eres menor de edad según la 
 - Al salir de un grupo, lo ya publicado queda a disposición del grupo; si eras la última persona, el grupo se cierra. Borrar tu cuenta equivale a salir de todos tus grupos.
 - Los cálculos de reparto y saldos entre miembros son orientativos y no constituyen un acuerdo legal entre las partes.
 
-## 8. Conexión bancaria (Open Banking)
+## 8. No somos un asesor financiero
 
-*Función no disponible todavía: la App la muestra como "Muy pronto" y el servidor la mantiene desactivada.* Cuando se active:
+ChillPocket es una herramienta de organización y visualización de información financiera. No ofrece asesoramiento financiero, fiscal ni de inversión. Las estimaciones, alertas, resúmenes y proyecciones que muestra son orientativos y no sustituyen el consejo de un profesional cualificado. Las notificaciones de la App (alertas de gasto, recordatorios, resúmenes) dependen de los permisos y la gestión de energía de tu dispositivo y pueden no llegar a tiempo; en iPhone, los resúmenes y las alertas se calculan cuando abres la App.
 
-- Utilizará servicios de terceros regulados (Enable Banking, proveedor AISP bajo PSD2) para acceder, con tu consentimiento explícito, a información de tus cuentas bancarias.
-- ChillPocket actuará únicamente como visualizador de esa información; no inicia pagos ni mueve fondos en tu nombre.
-- Serás responsable de revisar y renovar el consentimiento con tu banco cuando expire, y de desconectar cualquier cuenta que ya no desees sincronizar.
-- No garantizamos la disponibilidad continua de la conexión con un banco concreto: depende de tu banco y de Enable Banking, ajenos a nuestro control.
-
-## 9. No somos un asesor financiero
-
-ChillPocket es una herramienta de organización y visualización de información financiera. No ofrece asesoramiento financiero, fiscal ni de inversión. Las estimaciones, alertas, resúmenes y proyecciones que muestra (ahorro, límites, jubilación, impuestos, etc.) son orientativos y no sustituyen el consejo de un profesional cualificado. Las notificaciones de la App (alertas de gasto, recordatorios, resúmenes) dependen de los permisos y la gestión de energía de tu dispositivo y pueden no llegar a tiempo; en iPhone, los resúmenes y las alertas se calculan cuando abres la App.
-
-## 10. Tus datos y su conservación
+## 9. Tus datos y su conservación
 
 - Tus transacciones se guardan en tu dispositivo. Eres responsable de hacer copias con la función de exportación (Ajustes → Descarga) antes de cambiar de móvil, desinstalar la App o borrar tu cuenta; la App no participa en la copia de seguridad automática de Android en la nube ni en la copia de iCloud en iPhone.
 - Puedes eliminar todos tus datos, locales y en nuestro servidor, con la opción **Borrar cuenta** de Ajustes. Esta acción es irreversible. Solo quedan en el dispositivo unas marcas técnicas sin datos tuyos (por ejemplo, que la prueba gratuita ya se usó) y el estado de tu suscripción en la tienda.
 - Si reinstalas la App o borras sus datos sin usar "Borrar cuenta", la cuenta anónima anterior queda sin uso y se elimina automáticamente de nuestro servidor tras 180 días de inactividad, saliendo de sus grupos compartidos. En iPhone, el sistema puede conservar tu cuenta anónima y tu clave de IA aunque desinstales la App: usa "Borrar cuenta" antes de desinstalar si quieres eliminarlas.
 
-## 11. Uso aceptable
+## 10. Uso aceptable
 
 Te comprometes a no usar la App para actividades ilícitas; a no intentar acceder a cuentas bancarias, notificaciones o grupos compartidos que no te pertenezcan o para los que no tengas autorización; a no usar claves de API de terceros sin su permiso; a no compartir textos o imágenes sobre los que no tengas derechos; y a no realizar ingeniería inversa de la App, eludir sus mecanismos de suscripción, prueba gratuita o límites de uso, ni interferir con sus integraciones.
 
-## 12. Propiedad intelectual
+## 11. Propiedad intelectual
 
 ChillPocket, su código, diseño y marca son propiedad de ChillWorks-apps. No se concede ninguna licencia para copiar, modificar o redistribuir la App fuera del uso personal permitido por las tiendas de aplicaciones. Los datos que introduces son tuyos.
 
-## 13. Limitación de responsabilidad
+## 12. Limitación de responsabilidad
 
-La App se proporciona "tal cual". En la medida permitida por la ley, ChillWorks-apps no se hace responsable de decisiones financieras tomadas a partir de la información mostrada en la App, ni de errores u omisiones en los datos introducidos manualmente, importados desde archivos, notificaciones, texto o imágenes compartidos, voz, inteligencia artificial o conexiones de Open Banking, ni de la pérdida de datos derivada de no haber realizado copias de seguridad, ni de la indisponibilidad de servicios de terceros (Google, Apple, RevenueCat, Enable Banking, tu banco).
+La App se proporciona "tal cual". En la medida permitida por la ley, ChillWorks-apps no se hace responsable de decisiones financieras tomadas a partir de la información mostrada en la App, ni de errores u omisiones en los datos introducidos manualmente, importados desde archivos, notificaciones, texto o imágenes compartidos, voz o inteligencia artificial, ni de la pérdida de datos derivada de no haber realizado copias de seguridad, ni de la indisponibilidad de servicios de terceros (Google, Apple, RevenueCat, tu banco).
 
-## 14. Terminación
+## 13. Terminación
 
 Puedes dejar de usar la App y desinstalarla o borrar tu cuenta en cualquier momento. Podemos suspender o discontinuar el servicio, total o parcialmente, con preaviso razonable cuando sea posible, y restringir el acceso a quien incumpla estos términos.
 
-## 15. Cambios en estos términos
+## 14. Cambios en estos términos
 
 Podemos actualizar estos Términos ocasionalmente. Los cambios materiales se indicarán actualizando la fecha al inicio del documento y, cuando sea relevante, en la App.
 
-## 16. Legislación aplicable
+## 15. Legislación aplicable
 
 Estos términos se rigen por la normativa española y europea aplicable. Si eres consumidor, conservas los derechos que te reconozca la legislación de tu país de residencia.
 
-## 17. Contacto
+## 16. Contacto
 
 Para cualquier consulta: **development@chillworks-apps.com**
