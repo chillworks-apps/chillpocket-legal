@@ -1,6 +1,6 @@
 # Política de Privacidad — ChillPocket
 
-**Última actualización:** 24 de noviembre de 2026  
+**Última actualización:** 11 de diciembre de 2026  
 **Desarrollador:** ChillWorks-apps  
 **Contacto:** development@chillworks-apps.com
 
@@ -10,7 +10,7 @@
 
 ChillPocket es una aplicación de control financiero personal desarrollada por ChillWorks-apps. Esta política explica qué datos se recogen, cómo se usan, dónde se guardan y qué derechos tienes.
 
-En resumen: **tus transacciones viven en tu móvil**. Solo salen de él si activas funciones concretas (categorías compartidas, inteligencia artificial, conexión bancaria), y en cada caso te explicamos qué se envía y a quién.
+En resumen: **tus transacciones viven en tu móvil**. Solo salen de él si activas funciones concretas (categorías y objetivos compartidos, inteligencia artificial), y en cada caso te explicamos qué se envía y a quién.
 
 ---
 
@@ -27,15 +27,15 @@ En resumen: **tus transacciones viven en tu móvil**. Solo salen de él si activ
 | Controles de gasto, objetivos de ahorro y reglas de ahorro automático | Funcionalidad de presupuesto |
 | Resúmenes semanales y mensuales generados por la app | Función "Pendientes → Resumen" |
 
-Todos estos datos se guardan en la base de datos local de tu dispositivo. **No se envían a servidores de ChillPocket ni se comparten con terceros**, salvo en las funciones opcionales descritas en las secciones 2.2 a 2.12. Los resúmenes y las alertas se calculan en tu móvil, sin enviar nada fuera: en Android, también cuando la app está cerrada (una tarea periódica del sistema); en iPhone, cuando la abres.
+Todos estos datos se guardan en la base de datos local de tu dispositivo. **No se envían a servidores de ChillPocket ni se comparten con terceros**, salvo en las funciones opcionales descritas en las secciones 2.2 a 2.11. Los resúmenes y las alertas se calculan en tu móvil, sin enviar nada fuera: en Android, también cuando la app está cerrada (una tarea periódica del sistema); en iPhone, cuando la abres.
 
 ChillPocket está **excluida de la copia de seguridad automática de Android en la nube** (Google Drive): tus datos no se suben a tu cuenta de Google. En iPhone, la app marca su base de datos, sus archivos y sus preferencias como **excluidos de la copia de iCloud y de la del ordenador**, y guarda tu clave de IA de forma que no se transfiera a otro dispositivo. Si cambias de móvil, usa la exportación e importación de datos (Ajustes → Descarga) para llevarlos contigo.
 
 ### 2.2 Identificador anónimo (Firebase)
 
-Al abrir la app por primera vez se crea una **cuenta anónima** en Firebase Authentication (Google). Es un identificador aleatorio sin nombre, correo ni teléfono. Sirve para que las funciones que necesitan un servidor (categorías compartidas, conexión bancaria, borrado de cuenta) sepan qué datos son tuyos. Puedes eliminarlo en cualquier momento con "Borrar cuenta" (ver sección 6).
+Al abrir la app por primera vez se crea una **cuenta anónima** en Firebase Authentication (Google). Es un identificador aleatorio sin nombre, correo ni teléfono. Sirve para que las funciones que necesitan un servidor (categorías y objetivos compartidos, borrado de cuenta) sepan qué datos son tuyos. Puedes eliminarlo en cualquier momento con "Borrar cuenta" (ver sección 6).
 
-Si reinstalas la app o borras sus datos, se crea un identificador nuevo y el anterior queda huérfano (en iPhone, el sistema puede conservar el identificador en su llavero aunque desinstales la app, y entonces la app lo reutiliza al reinstalarla; para eliminarlo, usa "Borrar cuenta" antes de desinstalar). Para no conservar datos que nadie puede reclamar, **las cuentas anónimas sin actividad durante 180 días se eliminan automáticamente** de nuestro servidor, junto con sus datos: se cierran sus conexiones bancarias, se retira a esa cuenta de sus categorías y objetivos compartidos y se borra su registro (sección 4).
+Si reinstalas la app o borras sus datos, se crea un identificador nuevo y el anterior queda huérfano (en iPhone, el sistema puede conservar el identificador en su llavero aunque desinstales la app, y entonces la app lo reutiliza al reinstalarla; para eliminarlo, usa "Borrar cuenta" antes de desinstalar). Para no conservar datos que nadie puede reclamar, **las cuentas anónimas sin actividad durante 180 días se eliminan automáticamente** de nuestro servidor, junto con sus datos: se retira a esa cuenta de sus categorías y objetivos compartidos y se borra su registro (sección 4).
 
 ### 2.3 Avisos de tu banco: lectura de notificaciones (Android) y captura por Atajos (iPhone). Opcional, desactivado por defecto
 
@@ -64,7 +64,7 @@ Si reinstalas la app o borras sus datos, se crea un identificador nuevo y el ant
 Si desde otra app usas "Compartir" y eliges ChillPocket:
 
 - Un **texto** (por ejemplo, el aviso de tu banco) se analiza en tu móvil para crear una transacción, igual que en 2.3. Solo si tienes tu clave de IA configurada puede enviarse a Gemini cuando el análisis local no basta.
-- Una **imagen** (por ejemplo, la foto de un ticket desde la galería; solo Android por ahora, hasta 10 MB en JPEG, PNG, WEBP o HEIC) sigue el mismo camino que una foto hecha desde la app: se copia temporalmente, se envía a Gemini con tu clave (sección 2.5) y la copia temporal se elimina siempre, también si cancelas. Sin clave de IA, la app no puede leer la imagen.
+- En Android, también una **imagen** (por ejemplo, la foto de un ticket desde la galería, hasta 10 MB en JPEG, PNG, WEBP o HEIC), que sigue el mismo camino que una foto hecha desde la app: se copia temporalmente, se envía a Gemini con tu clave (sección 2.5) y la copia temporal se elimina siempre, también si cancelas. Sin clave de IA, la app no puede leer la imagen.
 
 Cada texto o imagen compartido se consume una sola vez: no queda guardado en la app. En iPhone, el texto compartido espera en el mismo espacio privado del iPhone descrito en la sección 2.3 hasta que abres ChillPocket.
 
@@ -95,20 +95,9 @@ Si creas o te unes a una **categoría compartida** o a un **objetivo de ahorro c
 
 ### 2.7 Avisos y configuración de la app
 
-La app descarga ocasionalmente **avisos y novedades** publicados por ChillWorks-apps y **datos de configuración de la app** (por ejemplo, si la prueba gratuita está activa y cuánto dura, o qué incluye el plan gratuito) desde nuestro servidor (Firebase). Es una descarga de solo lectura: no se envía ningún dato tuyo.
+La app descarga ocasionalmente **avisos y novedades** publicados por ChillWorks-apps y **datos de configuración de la app** (por ejemplo, si la prueba gratuita está activa y cuánto dura, o qué incluye el plan gratuito) desde nuestro servidor (Firebase). Es una descarga de solo lectura, igual para todos los usuarios: no se envía ningún dato tuyo.
 
-### 2.8 Conexión bancaria — Open Banking (Enable Banking)
-
-*Esta función no está disponible todavía: la app la muestra como "Muy pronto" y el servidor la mantiene desactivada.* Cuando se active y la uses para vincular una cuenta bancaria real:
-
-- La conexión se realizará mediante **Enable Banking**, un proveedor de servicios de información de cuentas (AISP) regulado bajo PSD2, con un flujo OAuth2 en el que autorizas el acceso directamente en la web de tu banco o de Enable Banking. **ChillPocket nunca verá ni almacenará tus credenciales bancarias.**
-- Tras autorizar la conexión, se guardarán en nuestro servidor (Firebase / Google Cloud, región europe-west1) estos metadatos: IBAN, nombre del titular, nombre y país del banco, tipo de cuenta y fecha de validez del consentimiento. Se conservarán mientras la conexión esté activa.
-- Los movimientos (importe, fecha, concepto, comercio) se obtendrán a través de Enable Banking y se transferirán a tu dispositivo para guardarse en tu base de datos local. **No conservaremos un histórico de tus movimientos en el servidor.** El concepto de un movimiento puede incluir nombres o IBAN de terceros; si tienes clave de IA, el concepto puede enviarse a Gemini para identificar el comercio.
-- Podrás desconectar un banco cuando quieras desde Ajustes → Detección bancaria. Al hacerlo se eliminará permanentemente el registro de esa conexión (IBAN incluido) de nuestro servidor y se revocará el acceso en Enable Banking.
-- El consentimiento tendrá validez limitada (normalmente entre 90 y 180 días según el banco); después deberás renovarlo.
-- Consulta la [Política de Privacidad de Enable Banking](https://enablebanking.com/privacy).
-
-### 2.9 Publicidad — Google AdMob (solo usuarios gratuitos)
+### 2.8 Publicidad — Google AdMob (solo usuarios gratuitos)
 
 Si no tienes una suscripción activa de ChillPocket Pro, la app muestra publicidad mediante Google AdMob: un banner y, solo cuando tú eliges verlos, anuncios a pantalla completa (por ejemplo, para abrir completo tu resumen mensual o generar el PDF).
 
@@ -120,7 +109,7 @@ Si no tienes una suscripción activa de ChillPocket Pro, la app muestra publicid
 - Esta recopilación está sujeta a la [Política de Privacidad de Google](https://policies.google.com/privacy). Puedes restablecer o desactivar la personalización del identificador publicitario en los ajustes de tu móvil (Android: Google → Anuncios; iPhone: Privacidad y seguridad → Rastreo).
 - Los usuarios Pro, y quien está en la prueba gratuita, no ven publicidad ni reciben el formulario de consentimiento.
 
-### 2.10 Suscripciones — RevenueCat
+### 2.9 Suscripciones — RevenueCat
 
 La gestión de la suscripción ChillPocket Pro se realiza a través de Google Play (Android) o de la App Store de Apple (iPhone), y RevenueCat. **El pago lo procesa la tienda:** ChillPocket nunca ve tu método de pago.
 
@@ -130,20 +119,20 @@ La gestión de la suscripción ChillPocket Pro se realiza a través de Google Pl
 - La pantalla de suscripción se muestra en el idioma de la app y el precio se consulta en la tienda en tu moneda local.
 - Consulta la [Política de Privacidad de RevenueCat](https://www.revenuecat.com/privacy).
 
-### 2.11 Reportar un problema / Compartir experiencia (opcional, iniciado por ti)
+### 2.10 Reportar un problema / Compartir experiencia (opcional, iniciado por ti)
 
 Estas opciones de Ajustes abren un formulario externo de Google Forms. Enviarlo es voluntario y está sujeto a la política de privacidad de Google.
 
-### 2.12 Notificaciones que te envía la app
+### 2.11 Notificaciones que te envía la app
 
-Con tu permiso para mostrar notificaciones, la app puede avisarte de: pagos detectados desde el banco, un control de gasto que se acerca a su límite, el recordatorio semanal, el resumen semanal o mensual listo, aportes de ahorro automático y el fin de la prueba gratuita o de tu plan Pro. Todas se generan **en tu móvil** con tus propios datos; no hay servidor de notificaciones *push* ni se envía nada fuera. En iPhone, por ahora, no hay aviso del fin de la prueba ni del plan y, salvo el recordatorio semanal, las demás se generan cuando abres la app. En iPhone, la app te pide ese permiso la primera vez que llegas a la pantalla principal, no al instalarla. Puedes apagarlas en Ajustes ("Notificaciones de ChillPocket") o retirar el permiso en los ajustes de tu móvil.
+Con tu permiso para mostrar notificaciones, la app puede avisarte de: pagos detectados desde el banco, un control de gasto que se acerca a su límite, el recordatorio semanal, el resumen semanal o mensual listo, aportes de ahorro automático y el fin de la prueba gratuita o de tu plan Pro. Todas se generan **en tu móvil** con tus propios datos; no hay servidor de notificaciones *push* ni se envía nada fuera. En iPhone no hay aviso del fin de la prueba ni del plan y, salvo el recordatorio semanal, las demás se generan cuando abres la app. En iPhone, la app te pide ese permiso la primera vez que llegas a la pantalla principal, no al instalarla. Puedes apagarlas en Ajustes ("Notificaciones de ChillPocket") o retirar el permiso en los ajustes de tu móvil.
 
 ---
 
 ## 3. Datos que NO recopilamos
 
 - ❌ No usamos analytics ni herramientas de telemetría (sin Firebase Analytics, Crashlytics ni similares).
-- ❌ No pedimos permiso de ubicación ni usamos el GPS. La única ubicación que interviene es la aproximada que el proveedor de anuncios deduce de tu dirección IP (sección 2.9).
+- ❌ No pedimos permiso de ubicación ni usamos el GPS. La única ubicación que interviene es la aproximada que el proveedor de anuncios deduce de tu dirección IP (sección 2.8).
 - ❌ No accedemos a tus contactos.
 - ❌ No pedimos tu nombre real, correo ni teléfono para usar la app.
 - ❌ No vendemos ni cedemos datos a terceros.
@@ -163,8 +152,8 @@ Con tu permiso para mostrar notificaciones, la app puede avisarte de: pagos dete
 | Clave de IA (si la configuras) | Tu dispositivo (almacenamiento cifrado) | Hasta que la borres (en Ajustes → Funciones de IA o con "Borrar cuenta") |
 | Tu decisión sobre el consentimiento de anuncios | Tu dispositivo | Hasta que la cambies |
 | Copia local de los grupos compartidos (caché) | Tu dispositivo | Hasta "Borrar cuenta" |
-| Categorías y objetivos compartidos, metadatos de conexión bancaria, identificador anónimo | Firebase / Google Cloud, región europe-west1 (UE) | Mientras uses la app; las cuentas anónimas inactivas 180 días se eliminan automáticamente |
-| Datos enviados a Gemini, AdMob, RevenueCat, Enable Banking | Servidores de cada proveedor, según sus políticas | Según cada proveedor |
+| Categorías y objetivos compartidos, identificador anónimo | Firebase / Google Cloud, región europe-west1 (UE) | Mientras uses la app; las cuentas anónimas inactivas 180 días se eliminan automáticamente |
+| Datos enviados a Gemini, AdMob y RevenueCat | Servidores de cada proveedor, según sus políticas | Según cada proveedor |
 
 No existe ningún servidor de copia de seguridad de tus transacciones gestionado por ChillPocket, y la app no participa en la copia automática de Android en la nube ni en la copia de iCloud en iPhone. Cuando desinstalas la app, los datos locales se eliminan. En iPhone hay una excepción que impone el sistema: lo guardado en el llavero (tu clave de IA y el identificador anónimo de la sección 2.2) permanece en el iPhone aunque desinstales la app. Para eliminarlo también, usa "Borrar cuenta" antes de desinstalar.
 
@@ -173,7 +162,7 @@ No existe ningún servidor de copia de seguridad de tus transacciones gestionado
 ## 5. Seguridad
 
 - La clave de IA se almacena cifrada mediante el almacenamiento seguro del sistema operativo y nunca aparece en direcciones ni en los mensajes de error.
-- Las comunicaciones con Firebase, Gemini, RevenueCat y Enable Banking van cifradas (HTTPS).
+- Las comunicaciones con Firebase, Gemini y RevenueCat van cifradas (HTTPS).
 - Las peticiones a nuestro servidor (Firebase) se verifican con **Firebase App Check**, que usa la API Play Integrity de Google en Android y App Attest de Apple en iPhone para comprobar que proceden de la app original. Esta verificación no incluye tus datos financieros.
 - El acceso a los datos compartidos en Firebase está limitado por reglas de seguridad a los miembros de cada grupo, y las operaciones del grupo (entrar, salir, quitar, cambiar el reparto) las valida el servidor.
 - Las suscripciones se verifican a través de los canales seguros de Google Play, la App Store y RevenueCat.
@@ -185,9 +174,9 @@ No existe ningún servidor de copia de seguridad de tus transacciones gestionado
 
 - **Acceso y portabilidad:** exporta todos tus datos en XLSX, CSV o PDF desde Ajustes → Descarga.
 - **Rectificación:** edita o elimina cualquier transacción, categoría u objetivo desde la propia app.
-- **Supresión:** en Ajustes → Zona de peligro → **Borrar cuenta** se eliminan de forma irreversible tu base de datos local, tus preferencias (idioma y tema incluidos), tu clave de IA, las notificaciones pendientes, la copia local de los grupos, tus conexiones bancarias, tu participación en categorías y objetivos compartidos y tu cuenta anónima en nuestro servidor. Quedan en el móvil únicamente cosas que no son de la cuenta sino del dispositivo y que no contienen datos tuyos: unas marcas técnicas (que la prueba gratuita ya se usó, porque es una por móvil; que ya elegiste plan y ya viste los avisos de la prueba y del permiso de notificaciones), la última configuración descargada (sección 2.7) y el precio mostrado; y el estado de tu suscripción en la tienda, que gestionan la tienda (Google Play o App Store) y RevenueCat.
+- **Supresión:** en Ajustes → Zona de peligro → **Borrar cuenta** se eliminan de forma irreversible tu base de datos local, tus preferencias (idioma y tema incluidos), tu clave de IA, las notificaciones pendientes, la copia local de los grupos, tu participación en categorías y objetivos compartidos y tu cuenta anónima en nuestro servidor. Quedan en el móvil únicamente cosas que no son de la cuenta sino del dispositivo y que no contienen datos tuyos: unas marcas técnicas (que la prueba gratuita ya se usó, porque es una por móvil; que ya elegiste plan y ya viste los avisos de la prueba y del permiso de notificaciones), la última configuración descargada (sección 2.7) y el precio mostrado; y el estado de tu suscripción en la tienda, que gestionan la tienda (Google Play o App Store) y RevenueCat.
 - **Retirar permisos:** puedes desactivar la lectura de notificaciones (Android), el permiso para mostrar notificaciones, el micrófono, el reconocimiento de voz, la cámara o las fotos en cualquier momento desde los ajustes de tu móvil. En iPhone, la captura de avisos se detiene apagándola en Ajustes de ChillPocket o borrando tu automatización en Atajos.
-- **Publicidad:** puedes cambiar tu decisión sobre los anuncios personalizados en Ajustes → *Opciones de privacidad de anuncios* (sección 2.9).
+- **Publicidad:** puedes cambiar tu decisión sobre los anuncios personalizados en Ajustes → *Opciones de privacidad de anuncios* (sección 2.8).
 
 Para cualquier consulta relacionada con la privacidad, escribe a **development@chillworks-apps.com**. Si consideras que no hemos atendido tus derechos, puedes reclamar ante la Agencia Española de Protección de Datos ([www.aepd.es](https://www.aepd.es)).
 
